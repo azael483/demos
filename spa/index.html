@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2f4a43">
+<title>Spa Aurora · Masajes, faciales y rituales de bienestar en Cancún</title>
+<meta name="description" content="Spa Aurora: masajes, faciales y rituales corporales en cabinas privadas. Reserva tu ritual, elige terapeuta y horario, y confirma por WhatsApp. Ejemplo de diseño con contenido ficticio.">
+<meta property="og:title" content="Spa Aurora"><meta property="og:image" content="img/hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DaySpa","name":"Spa Aurora (ejemplo)","image":"img/hero.jpg","telephone":"+525573818173","priceRange":"$$","openingHours":"Mo-Sa 10:00-20:00","address":{"@type":"PostalAddress","streetAddress":"Calle Ejemplo 123","addressLocality":"Cancún","addressCountry":"MX"}}</script>
+<style>
+@font-face{font-family:Cormorant;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:400;src:url(fonts/manrope-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:500;src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:600;src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:700;src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--sage:#2f4a43;--sage2:#4d7165;--sand:#f6efe7;--sand2:#e9dccb;--clay:#b5754f;--ink:#1c2926;--mut:#5f6d68}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 1rem/1.65 Manrope,system-ui,sans-serif;background:var(--sand);color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.02}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}.w{max-width:1180px;margin:auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}
+.aviso{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff3cd;color:#5c4400;text-align:center;font-size:.76rem;padding:5px}
+header{position:fixed;inset:0 0 auto;z-index:40;transition:.35s;color:#fff}
+header.solid{background:rgba(246,239,231,.94);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--sand2)}
+nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font:600 1.7rem Cormorant,serif;text-decoration:none;letter-spacing:.02em}.logo i{font-style:italic;font-weight:500}
+.links{display:flex;gap:30px;align-items:center}.links a{padding:8px 0;text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.04em}.links a.btn{padding:12px 26px;font-weight:600}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:var(--clay);color:#fff;border:0;border-radius:99px;padding:14px 28px;font:600 .9rem Manrope;letter-spacing:.03em;text-decoration:none;cursor:pointer;transition:.3s}
+.btn:hover{background:var(--sage);transform:translateY(-2px)}.btn.g{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(8px)}.btn.g:hover{background:#fff;color:var(--sage)}
+.burger{display:none;background:none;border:0;color:inherit;font-size:1.7rem;cursor:pointer}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;transform:scale(1.06);animation:zoom 14s ease-out forwards}@keyframes zoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,32,29,.5),rgba(20,32,29,0) 62%),linear-gradient(180deg,rgba(20,32,29,.35) 0%,rgba(20,32,29,.05) 38%,rgba(20,32,29,.78) 100%)}
+.hero .w{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;padding-bottom:84px;padding-top:140px;width:100%}
+.hero .eb{text-shadow:0 1px 12px rgba(0,0,0,.45)}.eb{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:#f0cfb2}
+.hero h1{font-size:clamp(3.2rem,8.4vw,7.4rem);margin:16px 0 20px;letter-spacing:-.01em}.hero h1 em{color:#f0cfb2}
+.hero p{max-width:30rem;opacity:.9;font-size:1.08rem}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.qb{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(16px);border-radius:26px;padding:26px;display:grid;gap:12px}
+.qb b{font:500 1.6rem Cormorant,serif}.qb select,.qb input{width:100%;border:0;border-radius:14px;padding:13px 14px;font:500 .95rem Manrope;background:rgba(255,255,255,.95);color:var(--ink)}
+.facts{position:absolute;z-index:2;right:22px;top:50%;writing-mode:vertical-rl;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.75}
+section{padding:110px 0;position:relative}.sh{max-width:36rem;margin-bottom:46px}.sh h2{font-size:clamp(2.4rem,5vw,4rem);margin:12px 0}.sh p{color:var(--mut)}.eb.c{color:var(--clay)}
+.rx{display:flex;gap:10px;height:660px}
+.rp{position:relative;flex:1;border-radius:28px;overflow:hidden;cursor:pointer;transition:flex .7s cubic-bezier(.2,.7,.2,1);color:#fff;isolation:isolate}
+.rp.on{flex:4.6;cursor:default}.rp img{position:absolute;inset:0;z-index:-2;transition:transform 1s}.rp:hover img{transform:scale(1.04)}
+.rp:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,32,29,.15),rgba(20,32,29,.82))}
+.rp .lb{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);writing-mode:vertical-rl;rotate:180deg;font:500 2.2rem Cormorant,serif;white-space:nowrap;transition:.3s}.rp.on .lb{opacity:0}
+.rp .ct{position:absolute;inset:auto 0 0;padding:34px;opacity:0;transform:translateY(20px);transition:.5s;pointer-events:none}.rp.on .ct{opacity:1;transform:none;transition-delay:.35s;pointer-events:auto}
+.ct h3{font-size:2.6rem}.ct>p{max-width:26rem;opacity:.88;margin:8px 0 18px;font-size:.95rem}
+.ct ul{list-style:none;padding:0;display:grid;gap:2px;max-width:34rem}.ct li{display:grid;grid-template-columns:1fr auto auto auto;gap:14px;align-items:center;padding:11px 0;border-top:1px solid rgba(255,255,255,.28);font-size:.95rem}
+.ct li span{opacity:.7;font-size:.82rem}.ct li em{font:600 1.35rem Cormorant,serif;font-style:normal}.ct li button{background:#fff;color:var(--sage);border:0;border-radius:99px;padding:10px 18px;font:600 .8rem Manrope;cursor:pointer}.ct li button:hover{background:var(--clay);color:#fff}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.stk{position:relative;height:640px}.stk .a{position:absolute;left:0;top:0;width:68%;height:80%;border-radius:200px 200px 24px 24px;overflow:hidden}.stk .b{position:absolute;right:0;bottom:0;width:52%;height:50%;border-radius:24px;overflow:hidden;border:10px solid #fff}
+.ph h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin:12px 0 18px}.ph>div>p{color:var(--mut);max-width:30rem}
+.st{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}.st b{display:block;font:500 3.2rem Cormorant,serif;color:var(--sage2);line-height:1}.st span{font-size:.82rem;color:var(--mut)}
+.dark{background:var(--sage);color:#fff}.dark .sh p{color:rgba(255,255,255,.75)}
+.gl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 18px;scrollbar-width:none}.gl::-webkit-scrollbar{display:none}
+.gl figure{flex:0 0 min(78vw,430px);scroll-snap-align:start}.gl .im{height:380px;border-radius:22px;overflow:hidden}.gl figcaption{margin-top:12px;font:500 1.3rem Cormorant,serif}
+.arr{display:flex;gap:10px;margin-top:18px}.arr button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:none;color:#fff;font-size:1.2rem;cursor:pointer}.arr button:hover{background:#fff;color:var(--sage)}
+.bk{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}.bk h2{font-size:clamp(2.4rem,4.6vw,3.8rem);margin:12px 0 16px}.bk .nt{margin-top:26px;padding-top:20px;border-top:1px solid var(--sand2);font-size:.9rem;color:var(--mut)}
+form.f{background:#fff;border-radius:30px;padding:34px;display:grid;gap:18px;box-shadow:0 30px 70px rgba(47,74,67,.12)}
+label,.lab{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:7px}
+form.f select,form.f input[type=date],form.f input[type=text]{width:100%;border:1.5px solid var(--sand2);border-radius:14px;padding:13px 14px;font:500 1rem Manrope;background:#fff;color:var(--ink)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.th>div{position:relative}.th input{position:absolute;opacity:0}.th label{margin:0;border:1.5px solid var(--sand2);border-radius:16px;padding:10px;text-align:center;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.82rem;font-weight:600;color:var(--ink);transition:.2s}
+.th .av{width:54px;height:54px;border-radius:50%;overflow:hidden;margin:0 auto 6px}.th input:checked+label{border-color:var(--clay);background:#fbf1e8}.th input:focus-visible+label{outline:2px solid var(--sage)}
+.sl{display:flex;flex-wrap:wrap;gap:8px}.sl button{border:1.5px solid var(--sand2);background:#fff;border-radius:99px;padding:8px 16px;font:600 .85rem Manrope;cursor:pointer}.sl button[aria-pressed=true]{background:var(--sage);color:#fff;border-color:var(--sage)}.sl button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.sum{background:var(--sand);border-radius:14px;padding:13px 15px;font-size:.92rem;min-height:50px}.err{color:#b3341b;font-size:.85rem;min-height:1.2em}
+.q{text-align:center;max-width:780px;margin:auto}.q blockquote{font:500 clamp(1.7rem,3.6vw,2.7rem)/1.22 Cormorant,serif;min-height:200px}.q cite{display:block;margin:18px 0;color:var(--mut);font-style:normal;font-size:.9rem}.dots{display:flex;gap:8px;justify-content:center}.dot{width:40px;height:26px;border:0;background:none;position:relative;cursor:pointer}.dot:after{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--sand2)}.dot[aria-current=true]:after{background:var(--clay)}
+.vs{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.vs .im{height:520px;border-radius:28px;overflow:hidden}.vs h2{font-size:clamp(2.2rem,4vw,3.4rem);margin:12px 0 22px}
+.row{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--sand2)}.row b{min-width:110px}.row span{color:var(--mut)}
+footer{background:var(--ink);color:#b9c6c1;padding:40px 0 70px;font-size:.86rem;text-align:center}
+.wa{position:fixed;right:14px;bottom:44px;z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.rv{opacity:0;transform:translateY(26px);transition:.9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--sand);color:var(--ink);flex-direction:column;padding:22px;gap:18px}.links.open{display:flex}.burger{display:block}
+.hero .w,.ph,.bk,.vs{grid-template-columns:1fr}.facts{display:none}.rx{flex-direction:column;height:auto}.rp,.rp.on{flex:none;height:96px;transition:height .6s cubic-bezier(.2,.7,.2,1)}.rp.on{height:600px}.rp .lb{writing-mode:horizontal-tb;rotate:0deg;left:26px;bottom:30px;transform:none;font-size:1.9rem}
+.rp .ct{padding:22px}.ct li{grid-template-columns:1fr auto auto}.ct li span{display:none}.stk{height:480px}section{padding:70px 0}.wa.show{display:flex}.hero .w{padding-bottom:70px}.vs .im{height:340px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<a class="skip" href="#rituales">Saltar al contenido</a>
+<header id="hd"><nav class="w" aria-label="Principal"><a class="logo" href="#top">Spa <i>Aurora</i></a>
+<button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<div class="links"><a href="#rituales">Rituales</a><a href="#filosofia">Filosofía</a><a href="#galeria">Espacio</a><a href="#opiniones">Opiniones</a><a href="#visitanos">Visítanos</a><a class="btn" href="#reservar">Reservar</a></div></nav></header>
+<main id="top">
+<div class="hero"><img src="img/hero.jpg" alt="Cabina de spa con luz cálida, piedras y toallas" fetchpriority="high">
+<div class="w"><div><span class="eb">Spa urbano · Cancún</span><h1>Tiempo para <em>volver a ti</em></h1><p>Masajes, faciales y rituales corporales en cabinas privadas. Elige tu ritual, tu terapeuta y tu horario en menos de un minuto.</p>
+<div class="cta"><a class="btn" href="#reservar">Reservar mi ritual</a><a class="btn g" href="#rituales">Explorar la carta</a></div></div>
+<form class="qb" id="qb" aria-label="Reserva rápida"><b>Reserva rápida</b><select id="qr" aria-label="Ritual"></select><input id="qd" type="date" aria-label="Día"><button class="btn" type="submit">Continuar</button></form></div>
+<div class="facts">Lun–Sáb · 10:00 a 20:00 · Cabinas privadas</div></div>
+
+<section id="rituales"><div class="w"><div class="sh rv"><span class="eb c">Carta de rituales</span><h2>Elige cómo quieres sentirte</h2><p>Todos incluyen té de bienvenida y una charla previa para ajustar presión y aromas. Toca una categoría para explorar.</p></div>
+<div class="rx" id="rx">
+<article class="rp on" tabindex="0"><img src="img/ritual-masajes.jpg" alt="Masaje con aceites tibios" loading="lazy"><span class="lb">Masajes</span><div class="ct"><h3>Masajes</h3><p>Manos firmes y aceites tibios para soltar la tensión acumulada.</p><ul><li><b>Relajante</b><span>60 min</span><em>$650</em><button data-r="Masaje relajante">Reservar</button></li><li><b>Descontracturante</b><span>60 min</span><em>$750</em><button data-r="Masaje descontracturante">Reservar</button></li><li><b>Piedras calientes</b><span>75 min</span><em>$890</em><button data-r="Piedras calientes">Reservar</button></li></ul></div></article>
+<article class="rp" tabindex="0"><img src="img/ritual-faciales.jpg" alt="Tratamiento facial con mascarilla" loading="lazy"><span class="lb">Faciales</span><div class="ct"><h3>Faciales</h3><p>Limpieza, hidratación y masaje para una piel descansada.</p><ul><li><b>Hidratante</b><span>45 min</span><em>$550</em><button data-r="Facial hidratante">Reservar</button></li><li><b>Luminoso</b><span>60 min</span><em>$720</em><button data-r="Facial luminoso">Reservar</button></li></ul></div></article>
+<article class="rp" tabindex="0"><img src="img/ritual-cuerpo.jpg" alt="Exfoliación corporal con sales" loading="lazy"><span class="lb">Cuerpo</span><div class="ct"><h3>Cuerpo</h3><p>Exfoliaciones y envolturas que renuevan y dejan la piel suave.</p><ul><li><b>Exfoliación corporal</b><span>50 min</span><em>$680</em><button data-r="Exfoliación corporal">Reservar</button></li><li><b>Envoltura de arcilla</b><span>60 min</span><em>$760</em><button data-r="Envoltura de arcilla">Reservar</button></li></ul></div></article>
+<article class="rp" tabindex="0"><img src="img/ritual-paquetes.jpg" alt="Cabina doble para dos personas" loading="lazy"><span class="lb">Paquetes</span><div class="ct"><h3>Paquetes</h3><p>Para compartir, regalar o hacer del bienestar una costumbre.</p><ul><li><b>Escape en pareja</b><span>90 min</span><em>$1,400</em><button data-r="Escape en pareja">Reservar</button></li><li><b>Día de spa</b><span>3 h</span><em>$1,650</em><button data-r="Día de spa">Reservar</button></li><li><b>Ritual mensual (3)</b><span>3 sesiones</span><em>$1,800</em><button data-r="Ritual mensual">Reservar</button></li></ul></div></article>
+</div></div></section>
+
+<section id="filosofia" style="background:#fff"><div class="w ph"><div class="stk rv"><div class="a"><img src="img/filosofia-1.jpg" alt="Detalle de aromas y toallas" loading="lazy"></div><div class="b"><img src="img/filosofia-2.jpg" alt="Piedras y velas" loading="lazy"></div></div>
+<div class="rv"><span class="eb c">Nuestra filosofía</span><h2>Menos ruido, más presencia</h2><p>Creemos que el descanso se nota en los detalles: cabinas privadas, aceites naturales, temperatura cuidada y terapeutas que escuchan antes de empezar. Nada de prisas ni sesiones en serie.</p>
+<div class="st"><div><b data-n="10">0</b><span>rituales en carta</span></div><div><b data-n="3">0</b><span>terapeutas dedicados</span></div><div><b data-n="6">0</b><span>cabinas privadas</span></div></div></div></div></section>
+
+<section id="galeria" class="dark"><div class="w"><div class="sh rv"><span class="eb">El espacio</span><h2>Un lugar pensado para bajar el ritmo</h2></div>
+<div class="gl" id="gl">
+<figure><div class="im"><img src="img/galeria-1.jpg" alt="Recepción" loading="lazy"></div><figcaption>Recepción y té de bienvenida</figcaption></figure>
+<figure><div class="im"><img src="img/galeria-2.jpg" alt="Cabina individual" loading="lazy"></div><figcaption>Cabinas individuales</figcaption></figure>
+<figure><div class="im"><img src="img/galeria-3.jpg" alt="Cabina doble" loading="lazy"></div><figcaption>Cabina para dos</figcaption></figure>
+<figure><div class="im"><img src="img/galeria-4.jpg" alt="Sala de descanso" loading="lazy"></div><figcaption>Sala de descanso</figcaption></figure></div>
+<div class="arr"><button aria-label="Anterior" data-d="-1">←</button><button aria-label="Siguiente" data-d="1">→</button></div></div></section>
+
+<section id="reservar"><div class="w bk"><div class="rv"><span class="eb c">Reserva en línea</span><h2>Aparta tu espacio</h2><p style="color:var(--mut)">Elige ritual, terapeuta, día y hora. Te confirmamos por WhatsApp en minutos.</p><div class="nt">Cancelación sin costo con 24 horas de anticipación. Los horarios tachados ya están ocupados (ejemplo).</div></div>
+<form class="f" id="f" novalidate>
+<div><label for="rt">Ritual</label><select id="rt"></select></div>
+<div><span class="lab">Terapeuta</span><div class="th">
+<div><input type="radio" name="tp" id="t0" value="Cualquiera" checked><label for="t0"><div class="av" style="background:var(--sand2);display:grid;place-items:center;font-size:1.4rem">✦</div>Cualquiera</label></div>
+<div><input type="radio" name="tp" id="t1" value="Valeria"><label for="t1"><div class="av"><img src="img/terapeuta-1.jpg" alt=""></div>Valeria</label></div>
+<div><input type="radio" name="tp" id="t2" value="Daniela"><label for="t2"><div class="av"><img src="img/terapeuta-2.jpg" alt=""></div>Daniela</label></div></div></div>
+<div><label for="dt">Día</label><input id="dt" type="date"></div>
+<div><span class="lab" id="hl">Hora</span><div class="sl" role="group" aria-labelledby="hl"></div></div>
+<div><label for="nm">Tu nombre</label><input id="nm" type="text" autocomplete="name" placeholder="Nombre y apellido"></div>
+<div class="sum" id="sum" aria-live="polite">Elige ritual, día y hora para ver el resumen.</div><div class="err" id="err" role="alert"></div>
+<button class="btn" type="submit">Confirmar por WhatsApp</button></form></div></section>
+
+<section id="opiniones" style="background:#fff"><div class="w q rv"><span class="eb c">Opiniones</span><blockquote id="q" style="margin-top:20px"></blockquote><cite id="c"></cite><div class="dots" id="dots"></div></div></section>
+
+<section id="visitanos"><div class="w vs"><div class="im rv"><img src="img/visita.jpg" alt="Entrada del spa" loading="lazy"></div><div class="rv"><span class="eb c">Visítanos</span><h2>Te esperamos</h2>
+<div class="row"><b>Dirección</b><span>Calle Ejemplo 123, Centro · Cancún, Q. Roo (ficticia)</span></div><div class="row"><b>Horario</b><span>Lunes a sábado, 10:00 a 20:00 h</span></div><div class="row"><b>WhatsApp</b><span>55 7381 8173</span></div>
+<p style="margin-top:22px"><a class="btn" href="https://wa.me/525573818173?text=Hola%2C%20quiero%20informes%20de%20Spa%20Aurora">Escribirnos por WhatsApp</a></p></div></div></section>
+</main>
+<footer><div class="w">© Spa Aurora (ejemplo) · Página de demostración creada por ArqByte con contenido ficticio</div></footer>
+<a class="btn wa" href="https://wa.me/525573818173?text=Hola%2C%20quiero%20reservar%20en%20Spa%20Aurora">Reservar por WhatsApp</a>
+<div class="aviso">Ejemplo de diseño con contenido ficticio · no es un negocio real</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const R=[["Masajes",[["Masaje relajante","60 min",650],["Masaje descontracturante","60 min",750],["Piedras calientes","75 min",890]]],["Faciales",[["Facial hidratante","45 min",550],["Facial luminoso","60 min",720]]],["Cuerpo",[["Exfoliación corporal","50 min",680],["Envoltura de arcilla","60 min",760]]],["Paquetes",[["Escape en pareja","90 min",1400],["Día de spa","3 h",1650],["Ritual mensual","3 sesiones",1800]]]];
+const all=R.flatMap(g=>g[1]),m=n=>"$"+n.toLocaleString("es-MX"),opts='<option value="">Selecciona un ritual</option>'+R.map(g=>`<optgroup label="${g[0]}">${g[1].map(r=>`<option value="${r[0]}">${r[0]} · ${r[1]} · ${m(r[2])}</option>`).join("")}</optgroup>`).join("");
+$("#rt").innerHTML=opts;$("#qr").innerHTML=opts;
+const t=new Date(),min=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);$("#dt").min=$("#qd").min=min;
+const hd=$("#hd");const sc=()=>{hd.classList.toggle("solid",scrollY>50);$(".wa").classList.toggle("show",scrollY>innerHeight*.8)};addEventListener("scroll",sc,{passive:true});sc();
+const bg=$(".burger"),ln=$(".links");bg.onclick=()=>{const o=ln.classList.toggle("open");bg.setAttribute("aria-expanded",o)};ln.onclick=e=>{if(e.target.tagName==="A")ln.classList.remove("open")};
+const ps=$$(".rp");ps.forEach(p=>{const on=()=>{ps.forEach(x=>x.classList.toggle("on",x===p))};p.onclick=on;p.onfocus=on;p.onmouseenter=()=>{if(matchMedia("(hover:hover) and (min-width:901px)").matches)on()}});
+$$(".ct button").forEach(b=>b.onclick=e=>{e.stopPropagation();$("#rt").value=b.dataset.r;upd();$("#reservar").scrollIntoView()});
+$("#qb").onsubmit=e=>{e.preventDefault();$("#rt").value=$("#qr").value;$("#dt").value=$("#qd").value;slots();upd();$("#reservar").scrollIntoView()};
+const H=["10:00","11:30","13:00","15:00","16:30","18:00"];let hr="";
+function busy(d,h,i){let s=0;for(const c of d+"abc"[i])s=(s*31+c.charCodeAt(0))%97;return (s+H.indexOf(h)*7)%5===0}
+function slots(){const d=$("#dt").value,tp=+document.querySelector("[name=tp]:checked").id.slice(1);$(".sl").innerHTML="";H.forEach(h=>{const b=document.createElement("button");b.type="button";b.textContent=h;b.disabled=!d||sun(d)||busy(d,h,tp);b.setAttribute("aria-pressed",h===hr);b.onclick=()=>{hr=h;slots();upd()};$(".sl").append(b)});if(hr&&$$(".sl button:disabled").some(b=>b.textContent===hr))hr=""}
+const sun=d=>d&&new Date(d+"T12:00").getDay()===0;const fd=d=>d?new Date(d+"T12:00").toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long"}):"";
+const tpn=()=>{const v=document.querySelector("[name=tp]:checked").value;return v==="Cualquiera"?"la terapeuta disponible":v};
+function upd(){$("#err").textContent=sun($("#dt").value)?"Los domingos no abrimos; elige otro día.":"";const r=all.find(x=>x[0]===$("#rt").value);$("#sum").textContent=r&&$("#dt").value&&hr?`${r[0]} (${r[1]}) con ${tpn()} · ${fd($("#dt").value)}, ${hr} · ${m(r[2])}`:"Elige ritual, día y hora para ver el resumen."}
+$("#rt").onchange=upd;$("#dt").onchange=()=>{slots();upd()};$$("[name=tp]").forEach(x=>x.onchange=()=>{slots();upd()});slots();
+$("#f").onsubmit=e=>{e.preventDefault();const r=all.find(x=>x[0]===$("#rt").value),n=$("#nm").value.trim(),d=$("#dt").value;
+if(sun(d)){$("#err").textContent="Los domingos no abrimos; elige otro día.";return}
+if(!r||!d||!hr||!n){$("#err").textContent="Completa ritual, día, hora y tu nombre.";return}
+window.open("https://wa.me/525573818173?text="+encodeURIComponent(`Hola, soy ${n}. Quiero reservar: ${r[0]} (${r[1]}) con ${tpn()}, el ${fd(d)} a las ${hr}.`),"_blank","noopener")};
+const gl=$("#gl");$$(".arr button").forEach(b=>b.onclick=()=>gl.scrollBy({left:+b.dataset.d*gl.firstElementChild.offsetWidth,behavior:"smooth"}));
+const Q=[["Salí de la cabina como nueva. El trato es cálido y todo estaba impecable.","Andrea M. · Masaje relajante"],["El facial dejó mi piel increíble y el ambiente es muy tranquilo.","Lucía R. · Facial luminoso"],["Fuimos en pareja y fue el mejor regalo de aniversario. Volveremos.","Carlos y Sofía · Escape en pareja"]];let qi=0,tm;
+Q.forEach((_,i)=>{const d=document.createElement("button");d.className="dot";d.setAttribute("aria-label","Opinión "+(i+1));d.onclick=()=>{qi=i;sq();clearInterval(tm)};$("#dots").append(d)});
+function sq(){$("#q").textContent="“"+Q[qi][0]+"”";$("#c").textContent=Q[qi][1];$$(".dot").forEach((d,i)=>d.setAttribute("aria-current",i===qi))}sq();tm=setInterval(()=>{qi=(qi+1)%Q.length;sq()},6500);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);e.target.querySelectorAll("[data-n]").forEach(c=>{const n=+c.dataset.n;let k=0;const id=setInterval(()=>{c.textContent=++k;if(k>=n)clearInterval(id)},900/n)})}}),{threshold:.15});$$(".rv").forEach(x=>io.observe(x));
+</script></body></html>
