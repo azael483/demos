@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0a1a24">
+<title>Rent Caribe · Renta de autos y traslados en Cancún</title>
+<meta name="description" content="Rent Caribe: renta de autos y traslados desde el aeropuerto de Cancún. Elige fechas, compara autos con precio total y reserva por WhatsApp. Ejemplo de diseño con contenido ficticio.">
+<meta property="og:title" content="Rent Caribe"><meta property="og:image" content="img/hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"Rent Caribe (ejemplo)","image":"img/hero.jpg","telephone":"+525573818173","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"Av. Ejemplo 900","addressLocality":"Cancún","addressCountry":"MX"}}</script>
+<style>
+@font-face{font-family:Outfit;font-weight:500;src:url(fonts/outfit-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Outfit;font-weight:600;src:url(fonts/outfit-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Outfit;font-weight:700;src:url(fonts/outfit-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Outfit;font-weight:800;src:url(fonts/outfit-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:400;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:500;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:600;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:700;src:url(fonts/figtree-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--ink:#0a1a24;--aqua:#00b4d8;--teal:#0077b6;--coral:#ff6b57;--sand:#fff7ec;--ice:#f2f9fc;--mut:#58707e;--line:#d6e6ee}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{font:400 1rem/1.6 Figtree,system-ui,sans-serif;background:var(--ice);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.025em}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}.w{max-width:1200px;margin:auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}
+.aviso{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff3cd;color:#5c4400;text-align:center;font-size:.76rem;padding:5px}
+header{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:.3s}header.s{background:rgba(10,26,36,.94);backdrop-filter:blur(12px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.35rem Outfit}.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--aqua),var(--teal));display:block;position:relative}.logo i:after{content:"";position:absolute;left:7px;right:7px;top:13px;height:4px;border-radius:2px;background:#fff;box-shadow:0 -5px 0 -1px #fff}
+.links{display:flex;gap:26px;align-items:center}.links a{padding:8px 0;text-decoration:none;font-weight:500;font-size:.9rem;opacity:.92}.links a:hover{color:var(--aqua)}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:var(--coral);color:#fff;border:0;border-radius:12px;padding:14px 26px;font:700 .95rem Figtree;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover{background:#e5533f;transform:translateY(-1px)}.btn.k{background:var(--ink)}.btn.k:hover{background:var(--teal)}.btn.o{background:none;border:1.5px solid var(--line);color:var(--ink)}.btn.o:hover{border-color:var(--ink);background:none}.links a.btn{padding:11px 22px;color:#fff;opacity:1}
+.burger{display:none;background:none;border:1.5px solid #fff;color:#fff;border-radius:8px;padding:4px 10px;font-size:1.3rem;cursor:pointer}
+.hero{position:relative;color:#fff;background:var(--ink);padding:140px 0 150px;overflow:hidden}.hero>img{position:absolute;inset:0;opacity:.8}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,26,36,.88),rgba(10,26,36,.4) 65%,rgba(10,26,36,.15))}
+.hero .w{position:relative;z-index:2}.eb{display:inline-flex;gap:8px;align-items:center;font:700 .74rem Figtree;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua)}.eb:before{content:"";width:28px;height:3px;border-radius:2px;background:var(--aqua)}
+.hero h1{font-size:clamp(3rem,7.4vw,6.4rem);margin:18px 0 18px;max-width:11ch}.hero h1 em{font-style:normal;color:var(--aqua)}.hero p{max-width:30rem;font-size:1.1rem;opacity:.9}
+.sb{position:relative;z-index:5;margin-top:-84px}.sc{background:#fff;border-radius:22px;padding:22px;box-shadow:0 30px 70px rgba(10,26,36,.22)}
+.tb{display:inline-flex;gap:4px;background:var(--ice);border-radius:12px;padding:4px;margin-bottom:16px}.tb button{border:0;background:none;border-radius:9px;padding:10px 22px;font:700 .9rem Figtree;cursor:pointer;color:var(--mut)}.tb button[aria-selected=true]{background:var(--ink);color:#fff}
+.fg{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end}.fg label{font:700 .68rem Figtree;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:6px}
+select,input[type=date],input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 12px;font:500 1rem Figtree;background:#fff;color:var(--ink);height:50px}
+.err{color:#c0392b;font-size:.85rem;min-height:1.2em;margin-top:8px}
+section{padding:90px 0}.sh{max-width:40rem;margin-bottom:34px}.sh h2{font-size:clamp(2rem,4.4vw,3.4rem);margin:12px 0 10px}.sh p{color:var(--mut)}.eb.d{color:var(--teal)}.eb.d:before{background:var(--teal)}
+.tr{display:none;margin-top:18px}.tr.on{display:block}.rs{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:var(--ink);color:#fff;border-radius:16px;padding:22px 26px}.rs b{font:800 2.4rem Outfit;color:var(--aqua);display:block;line-height:1}.rs small{opacity:.75}.rs p{opacity:.85;font-size:.92rem;margin-top:4px}
+.ft{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}.ft button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:9px 20px;font:700 .88rem Figtree;cursor:pointer}.ft button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.ft select{width:auto;height:42px;padding:0 14px;margin-left:auto}
+.fl{display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:start}.ls{display:grid;gap:14px}
+.cc{display:grid;grid-template-columns:230px 1fr auto;gap:20px;align-items:center;background:#fff;border:2px solid transparent;border-radius:20px;padding:14px;transition:.2s}.cc:hover{border-color:var(--line)}.cc.sel{border-color:var(--aqua);box-shadow:0 10px 30px rgba(0,180,216,.18)}.cc .im{height:140px;border-radius:14px;overflow:hidden}
+.cc h3{font-size:1.4rem}.cc .ca{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.cc .ca span{background:var(--ice);border-radius:99px;padding:4px 12px;font:600 .78rem Figtree}.cc small{color:var(--mut)}
+.cc .pr{display:grid;gap:10px;justify-items:end;text-align:right;min-width:160px}.cc .pd b{font:700 1.15rem Outfit;color:var(--mut);display:block;line-height:1}.cc .pd small,.cc .pt2 small{display:block;color:var(--mut)}.cc .pt2 b{font:800 1.9rem Outfit;display:block;line-height:1.05}.cc.ag{opacity:.55}.cc.ag .btn{background:#9fb3bf;pointer-events:none}
+.sm{background:#fff;border-radius:22px;padding:26px;position:sticky;top:92px;box-shadow:0 20px 50px rgba(10,26,36,.1)}.sm h3{font-size:1.5rem;margin-bottom:12px}.sm dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:.92rem}.sm dt{color:var(--mut)}.sm dd{text-align:right;font-weight:700}
+.ex{display:grid;gap:8px;margin:14px 0;border-top:1px solid var(--line);padding-top:14px}.ex label{display:flex;gap:10px;align-items:center;cursor:pointer;font-size:.92rem}.ex input{accent-color:var(--teal);width:18px;height:18px}.ex em{margin-left:auto;font-style:normal;color:var(--mut);font-size:.84rem}
+.sm .tt{border-top:2px solid var(--ink);padding-top:14px;margin:6px 0 16px}.sm .tt b{font:800 2.2rem Outfit;display:block;line-height:1}.sm .tt small{color:var(--mut)}.sm .btn{width:100%}
+.tb2{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{padding:15px 20px;text-align:left;border-bottom:1px solid var(--line)}th{font:700 .72rem Figtree;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);background:var(--ice)}td:first-child{font-weight:700}tr:last-child td{border-bottom:0}.tw{overflow-x:auto}
+.zn{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.zn .im{border-radius:24px;overflow:hidden;height:420px}.zn ul{list-style:none;padding:0;display:grid;gap:12px;margin-top:20px}.zn li{display:flex;gap:14px;align-items:flex-start}.zn li:before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--aqua);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.dk{background:var(--ink);color:#fff}.dk .sh p{color:#a9c0cd}.ps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pt{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px}.pt i{font:800 2.6rem Outfit;color:var(--aqua);font-style:normal;display:block;line-height:1}.pt h3{font-size:1.3rem;margin:10px 0 6px}.pt p{color:#a9c0cd;font-size:.92rem}
+.q{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.q blockquote{background:#fff;border-radius:20px;padding:26px;font-size:1.05rem;border-left:5px solid var(--aqua)}.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:.86rem;color:var(--mut)}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{font:700 1.15rem Outfit;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";color:var(--coral);font-size:1.6rem;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--mut);padding-top:10px;max-width:44rem}
+footer{background:#06111a;color:#8aa3b3;padding:36px 0 70px;font-size:.86rem;text-align:center}.wa{position:fixed;right:14px;bottom:44px;z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--ink);flex-direction:column;padding:20px;gap:14px}.links.open{display:flex}.burger{display:block}
+.fg{grid-template-columns:1fr 1fr}.fg .btn{grid-column:1/-1}.fl,.zn{grid-template-columns:minmax(0,1fr)}.sm{position:static}.cc{grid-template-columns:minmax(0,1fr)}.cc .im{height:180px}.cc .pr{justify-items:start;text-align:left;grid-template-columns:auto auto 1fr;align-items:end;gap:16px}.cc .pr .btn{justify-self:end}.ps,.q{grid-template-columns:1fr}.zn .im{height:260px}section{padding:60px 0}.wa.show{display:flex}.hero{padding:120px 0 130px}.ft select{margin-left:0;width:100%}.rs{grid-template-columns:1fr}}
+@media(max-width:560px){.fg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<a class="skip" href="#flota">Saltar al contenido</a>
+<header id="hd"><nav class="w" aria-label="Principal"><a class="logo" href="#top"><i></i>Rent Caribe</a><button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<div class="links"><a href="#flota">Autos</a><a href="#traslados">Traslados</a><a href="#zonas">Zonas</a><a href="#como">Cómo funciona</a><a href="#faq">Dudas</a><a class="btn" href="#buscar">Reservar</a></div></nav></header>
+<main id="top">
+<div class="hero"><img src="img/hero.jpg" alt="Auto recorriendo la costa del Caribe" fetchpriority="high"><div class="w"><span class="eb">Renta de autos y traslados · Cancún</span><h1>Muévete a tu <em>ritmo</em></h1><p>Autos limpios, precio total claro y traslados desde el aeropuerto. Elige tus fechas, compara y reserva por WhatsApp en minutos.</p></div></div>
+
+<div class="sb" id="buscar"><div class="w"><div class="sc"><div class="tb" role="tablist" aria-label="Servicio"><button role="tab" id="t1" aria-selected="true">Renta de auto</button><button role="tab" id="t2" aria-selected="false">Traslado</button></div>
+<form class="fg" id="f1" novalidate><div><label for="lg">Entrega en</label><select id="lg"><option>Aeropuerto de Cancún</option><option>Zona Hotelera</option><option>Centro de Cancún</option><option>Playa del Carmen</option></select></div><div><label for="d1">Retiro</label><input id="d1" type="date"></div><div><label for="d2">Devolución</label><input id="d2" type="date"></div><div><label for="cat">Tipo de auto</label><select id="cat"><option value="">Todos</option><option>Compacto</option><option>Sedán</option><option>SUV</option><option>Van</option><option>Premium</option></select></div><button class="btn" type="submit">Ver autos</button></form>
+<form class="fg" id="f2" hidden novalidate><div><label for="or">Origen</label><select id="or"><option>Aeropuerto de Cancún</option></select></div><div><label for="ds">Destino</label><select id="ds"></select></div><div><label for="px">Pasajeros</label><select id="px"></select></div><div><label for="vj">Viaje</label><select id="vj"><option value="1">Sencillo</option><option value="2">Redondo</option></select></div><button class="btn" type="submit">Ver tarifa</button></form>
+<div class="err" id="er" role="alert"></div><div class="tr" id="tr" aria-live="polite"></div></div></div></div>
+
+<section id="flota"><div class="w"><div class="sh rv"><span class="eb d">Flota</span><h2>Elige tu auto, ve el <span style="color:var(--teal)">precio total</span></h2><p id="fi">Elige tus fechas arriba para ver el precio total de cada auto.</p></div>
+<div class="ft" id="ft"></div>
+<div class="fl"><div class="ls" id="ls"></div><aside class="sm" aria-live="polite" id="sm"></aside></div></div></section>
+
+<section id="traslados" style="background:#fff"><div class="w"><div class="sh rv"><span class="eb d">Traslados desde el aeropuerto</span><h2>Tarifas fijas por destino</h2><p>Precio por vehículo, por trayecto. Chofer, equipaje y seguimiento de tu vuelo incluidos (ejemplo).</p></div>
+<div class="tb2 rv tw"><table><thead><tr><th>Destino</th><th>Tiempo aprox.</th><th>Sedán (1–3)</th><th>SUV (4–5)</th><th>Van (6–9)</th></tr></thead><tbody id="tt"></tbody></table></div></div></section>
+
+<section id="zonas"><div class="w zn"><div class="im rv"><img src="img/ruta.jpg" alt="Costa del Caribe" loading="lazy"></div><div class="rv"><span class="eb d">Zonas de servicio</span><h2 style="font-size:clamp(2rem,4vw,3.2rem);margin-top:12px">Entregamos donde estés</h2>
+<ul><li>Aeropuerto de Cancún, sin filas ni traslados en shuttle (ejemplo).</li><li>Zona Hotelera, Centro y Puerto Morelos.</li><li>Playa del Carmen y Tulum, con costo de entrega según zona.</li><li>Devolución en el mismo punto o en otro, avisando con anticipación.</li></ul></div></div></section>
+
+<section id="como" class="dk"><div class="w"><div class="sh rv"><span class="eb">Cómo funciona</span><h2>Tres pasos y a manejar</h2></div>
+<div class="ps"><div class="pt rv"><i>1</i><h3>Elige fechas y auto</h3><p>Compara precios totales sin cargos escondidos.</p></div><div class="pt rv"><i>2</i><h3>Confirma por WhatsApp</h3><p>Te enviamos la confirmación y los requisitos.</p></div><div class="pt rv"><i>3</i><h3>Recoge y maneja</h3><p>Te entregamos el auto en el lugar acordado.</p></div></div>
+<div class="sh rv" style="margin-top:48px"><h2 style="font-size:1.8rem">Requisitos</h2><p>Identificación oficial o pasaporte, licencia de conducir vigente y tarjeta de crédito para el depósito en garantía (ejemplo). Edad mínima: 21 años.</p></div></div></section>
+
+<section><div class="w"><div class="q"><blockquote class="rv">“Reservé desde mi celular en cinco minutos y el auto estaba listo al aterrizar. Precio justo.”<cite>Karla V. · SUV familiar, 6 días</cite></blockquote><blockquote class="rv">“El chofer nos esperaba con el letrero y siguió el retraso del vuelo. Muy tranquilo.”<cite>Familia Ortiz · Traslado en van</cite></blockquote></div></div></section>
+
+<section id="faq" style="padding-top:0"><div class="w"><div class="sh rv"><h2>Preguntas frecuentes</h2></div>
+<details><summary>¿El precio incluye seguro?</summary><p>Se explica al cotizar: te mostramos qué coberturas incluye cada auto y cuáles puedes agregar (ejemplo).</p></details>
+<details><summary>¿Puedo recoger en el aeropuerto y devolver en otro lugar?</summary><p>Sí, avísanos al reservar para coordinarlo; puede tener un costo según la zona.</p></details>
+<details><summary>¿Qué pasa si mi vuelo se retrasa?</summary><p>En traslados damos seguimiento al vuelo. Para renta, avísanos por WhatsApp y ajustamos la hora de entrega.</p></details>
+<details><summary>¿Puedo cancelar?</summary><p>Sí, con 48 horas de anticipación sin costo (ejemplo).</p></details></div></section>
+</main>
+<footer><div class="w">© Rent Caribe (ejemplo) · Av. Ejemplo 900, Cancún (ficticia) · Atención diaria 7:00 a 22:00 · Página de demostración creada por ArqByte con contenido ficticio</div></footer>
+<a class="btn wa" href="https://wa.me/525573818173?text=Hola%2C%20quiero%20informes%20de%20Rent%20Caribe">Informes por WhatsApp</a>
+<div class="aviso">Ejemplo de diseño con contenido ficticio · no es un negocio real</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],m=n=>"$"+Math.round(n).toLocaleString("es-MX");
+const A=[["Compacto","Compacto económico",4,2,"Manual",650,"compacto"],["Compacto","Compacto automático",4,2,"Automático",750,"compacto"],["Sedán","Sedán cómodo",5,3,"Automático",850,"sedan"],["SUV","SUV familiar",5,4,"Automático",1100,"suv"],["Van","Van de 9 pasajeros",9,6,"Automático",1700,"van"],["Premium","Premium",5,3,"Automático",2300,"premium"]];
+const Z=[["Zona Hotelera","30–45 min",450,600,800],["Centro de Cancún","25–35 min",400,550,750],["Puerto Morelos","35–45 min",600,800,1000],["Playa del Carmen","50–60 min",900,1200,1500],["Tulum","1 h 30 min",1600,1900,2300]];
+const EX=[["Silla para bebé",60],["GPS",80],["Conductor adicional",50]];
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"),T=new Date(),add=n=>{const d=new Date(T);d.setDate(d.getDate()+n);return iso(d)};
+$("#d1").min=$("#d2").min=add(0);$("#d1").value=add(3);$("#d2").value=add(7);
+$("#ds").innerHTML=Z.map(z=>`<option>${z[0]}</option>`).join("");$("#px").innerHTML=Array.from({length:12},(_,i)=>`<option value="${i+1}" ${i===1?"selected":""}>${i+1} ${i?"pasajeros":"pasajero"}</option>`).join("");
+$("#tt").innerHTML=Z.map(z=>`<tr><td>${z[0]}</td><td>${z[1]}</td><td>${m(z[2])}</td><td>${m(z[3])}</td><td>${m(z[4])}</td></tr>`).join("");
+let fc="",sort="p",sel=-1,days=0,ready=false;const ex=new Set();
+const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%97;return h};
+const fd=s=>new Date(s+"T12:00").toLocaleDateString("es-MX",{weekday:"short",day:"numeric",month:"short"});
+function nd(){const a=new Date($("#d1").value+"T12:00"),b=new Date($("#d2").value+"T12:00");return Math.round((b-a)/864e5)}
+$("#ft").innerHTML=["Todos","Compacto","Sedán","SUV","Van","Premium"].map((c,i)=>`<button aria-pressed="${i===0}" data-c="${i?c:""}">${c}</button>`).join("")+'<select id="so" aria-label="Ordenar"><option value="p">Menor precio</option><option value="c">Mayor capacidad</option></select>';
+$$("#ft button").forEach(b=>b.onclick=()=>{fc=b.dataset.c;$("#cat").value=fc;list()});$("#so").onchange=e=>{sort=e.target.value;list()};
+function price(a){const d=Math.max(days,1),base=a[5]*d;return d>=7?base*.9:base}
+function list(){$$("#ft button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===fc));
+let L=A.map((a,i)=>({a,i,ag:ready&&hash(a[1]+$("#d1").value)%7===0})).filter(x=>!fc||x.a[0]===fc);L.sort((p,q)=>sort==="p"?p.a[5]-q.a[5]:q.a[2]-p.a[2]);
+$("#ls").innerHTML=L.map(({a,i,ag})=>`<article class="cc ${sel===i?"sel":""} ${ag?"ag":""}"><div class="im"><img src="img/auto-${a[6]}.jpg" alt="${a[1]}" loading="lazy"></div><div><h3>${a[1]}</h3><div class="ca"><span>${a[2]} pasajeros</span><span>${a[3]} maletas</span><span>${a[4]}</span><span>A/C</span></div><small>Kilometraje libre · cancelación sin costo con 48 h (ejemplo)</small></div><div class="pr"><div class="pd"><b>${m(a[5])}</b><small>por día</small></div>${ready?`<div class="pt2"><small>Total · ${days} ${days===1?"día":"días"}${days>=7?" · 10% por semana":""}</small><b>${m(price(a))}</b></div>`:""}<button class="btn ${sel===i?"k":""}" data-i="${i}" ${ag?"disabled":""}>${ag?"No disponible":sel===i?"Elegido":"Elegir"}</button></div></article>`).join("");
+$$(".cc button").forEach(b=>b.onclick=()=>{if(!ready){$("#er").textContent="Primero elige tus fechas y toca “Ver autos”.";$("#buscar").scrollIntoView();return}sel=+b.dataset.i;list()});sm()}
+function sm(){const a=A[sel];if(!ready||!a){$("#sm").innerHTML=`<h3>Tu reserva</h3><p style="color:var(--mut)">${ready?"Elige un auto para ver el resumen y los extras.":"Elige fechas y toca “Ver autos” para empezar."}</p>`;return}
+const e=[...ex].reduce((s,i)=>s+EX[i][1]*Math.max(days,1),0),t=price(a)+e;
+$("#sm").innerHTML=`<h3>Tu reserva</h3><dl><dt>Auto</dt><dd>${a[1]}</dd><dt>Entrega</dt><dd>${$("#lg").value}</dd><dt>Retiro</dt><dd>${fd($("#d1").value)}</dd><dt>Devolución</dt><dd>${fd($("#d2").value)}</dd><dt>Días</dt><dd>${days}</dd></dl><div class="ex">${EX.map((x,i)=>`<label><input type="checkbox" data-i="${i}" ${ex.has(i)?"checked":""}>${x[0]}<em>${m(x[1])}/día</em></label>`).join("")}</div><div class="tt"><small>Precio total estimado</small><b>${m(t)}</b><small>${days>=7?"Incluye 10% por renta semanal. ":""}Impuestos y depósito se confirman por WhatsApp.</small></div><a class="btn" id="go" href="#">Reservar por WhatsApp</a>`;
+$$("#sm .ex input").forEach(c=>c.onchange=()=>{c.checked?ex.add(+c.dataset.i):ex.delete(+c.dataset.i);sm()});
+$("#go").href="https://wa.me/525573818173?text="+encodeURIComponent(`Hola, quiero reservar: ${a[1]}, del ${fd($("#d1").value)} al ${fd($("#d2").value)} (${days} días), entrega en ${$("#lg").value}${ex.size?", con "+[...ex].map(i=>EX[i][0].toLowerCase()).join(", "):""}. Total estimado del sitio: ${m(t)}.`)}
+$("#f1").onsubmit=e=>{e.preventDefault();const d=nd();if(!$("#d1").value||!$("#d2").value||d<1){$("#er").textContent="La devolución debe ser al menos un día después del retiro.";return}$("#er").textContent="";days=d;ready=true;sel=-1;fc=$("#cat").value;$("#fi").textContent=`${fd($("#d1").value)} → ${fd($("#d2").value)} · ${days} ${days===1?"día":"días"} · entrega en ${$("#lg").value}`;list();$("#flota").scrollIntoView()};
+$("#d1").onchange=()=>{if($("#d2").value<=$("#d1").value){const d=new Date($("#d1").value+"T12:00");d.setDate(d.getDate()+1);$("#d2").value=iso(d)}$("#d2").min=$("#d1").value};
+function tab(i){$("#t1").setAttribute("aria-selected",i===0);$("#t2").setAttribute("aria-selected",i===1);$("#f1").hidden=i===1;$("#f2").hidden=i===0;$("#tr").classList.remove("on");$("#er").textContent=""}
+$("#t1").onclick=()=>tab(0);$("#t2").onclick=()=>tab(1);
+$("#f2").onsubmit=e=>{e.preventDefault();const z=Z.find(x=>x[0]===$("#ds").value),p=+$("#px").value,v=+$("#vj").value;if(p>9){$("#er").textContent="Para más de 9 pasajeros te armamos dos vehículos: escríbenos por WhatsApp.";$("#tr").classList.remove("on");return}$("#er").textContent="";
+const k=p<=3?2:p<=5?3:4,veh=["","","Sedán","SUV","Van"][k],pr=z[k]*(v===2?1.8:1);
+$("#tr").innerHTML=`<div class="rs"><div><small>${veh} · ${$("#or").value} → ${z[0]} · ${v===2?"redondo":"sencillo"}</small><b>${m(pr)}</b><p>${z[1]} aprox. · ${p} ${p===1?"pasajero":"pasajeros"} · chofer y equipaje incluidos (ejemplo)</p></div><a class="btn" href="https://wa.me/525573818173?text=${encodeURIComponent(`Hola, quiero un traslado ${v===2?"redondo":"sencillo"} del aeropuerto de Cancún a ${z[0]} para ${p} ${p===1?"pasajero":"pasajeros"} en ${veh.toLowerCase()}. Tarifa del sitio: ${m(pr)}.`)}">Reservar traslado</a></div>`;$("#tr").classList.add("on")};
+const hd=$("#hd"),bg=$(".burger"),ln=$(".links");bg.onclick=()=>{const o=ln.classList.toggle("open");bg.setAttribute("aria-expanded",o)};ln.onclick=e=>{if(e.target.tagName==="A")ln.classList.remove("open")};
+const sc=()=>{hd.classList.toggle("s",scrollY>40);$(".wa").classList.toggle("show",scrollY>innerHeight*.8)};addEventListener("scroll",sc,{passive:true});sc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});$$(".rv").forEach(x=>io.observe(x));list();
+</script></body></html>
