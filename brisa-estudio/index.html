@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brisa Studio — Yoga y Pilates (ejemplo de diseño)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--alt:#f6f1e8;--card:#ffffff;--ink:#12303a;--muted:#5b747b;--teal:#0f4c5c;--deep:#0a3440;--coral:#e0612f;--line:#e6ddcd;--sun:#fbd9a8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f25;--alt:#12282f;--card:#14303a;--ink:#f3ece0;--muted:#a9bcc1;--teal:#1b6b7f;--deep:#081a20;--line:#24444f}}
+:root[data-theme="dark"]{--bg:#0e1f25;--alt:#12282f;--card:#14303a;--ink:#f3ece0;--muted:#a9bcc1;--teal:#1b6b7f;--deep:#081a20;--line:#24444f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3,h4,.btn,.logo{font-family:Poppins,system-ui,sans-serif}
+h1,h2,h3,h4{margin:0;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+.top{background:var(--deep);color:#d7e6ea;font-size:13px}
+.top .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:24px}.logo span{color:var(--coral)}
+nav{display:flex;gap:26px;flex-wrap:wrap;font-weight:500;font-size:15px}
+nav a:hover,nav a.on{color:var(--coral)}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:600;font-size:15px;padding:13px 28px;border-radius:6px;border:0;cursor:pointer}
+.btn.line{background:transparent;border:2px solid #fff}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(115deg,rgba(10,52,64,.96) 25%,rgba(15,76,92,.78)),linear-gradient(160deg,#2a8a9c,#0f4c5c);padding:110px 0 150px}
+.hero:before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;background:var(--coral);opacity:.9}
+.hero:after{content:"";position:absolute;right:130px;bottom:-140px;width:300px;height:300px;border-radius:50%;background:var(--sun);opacity:.85}
+.hero .w{position:relative;z-index:1}
+.tag{display:inline-block;background:rgba(255,255,255,.15);padding:6px 16px;border-radius:99px;font-size:13px;font-weight:500;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.5vw,60px);font-weight:700;max-width:13em;margin-bottom:18px}
+.hero p{max-width:34em;opacity:.92;font-size:18px;margin:0 0 30px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:-72px;position:relative;z-index:2}
+.box{background:var(--card);border-radius:10px;padding:28px 24px;box-shadow:0 10px 30px rgba(10,52,64,.12);border-bottom:4px solid var(--coral)}
+.box i{font-style:normal;font-size:30px;display:block;margin-bottom:10px}
+.box h4{font-size:18px;margin-bottom:6px}.box p{margin:0;color:var(--muted);font-size:14.5px}
+section{padding:84px 0}
+.alt{background:var(--alt)}
+.eyebrow{color:var(--coral);font-family:Poppins;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.pic{position:relative;aspect-ratio:1/.85;border-radius:14px;background:linear-gradient(150deg,#0f4c5c,#2a8a9c 55%,#fbd9a8);overflow:hidden}
+.pic:before{content:"";position:absolute;width:38%;aspect-ratio:1;border-radius:50%;background:var(--coral);left:12%;top:16%}
+.pic b{position:absolute;right:16px;bottom:16px;background:var(--coral);color:#fff;padding:14px 20px;border-radius:10px;font:700 15px Poppins;text-align:center;line-height:1.3}
+.pic b em{display:block;font-style:normal;font-size:28px}
+.two p{color:var(--muted)}
+ul.ck{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:10px}
+ul.ck li:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:12px;margin-right:10px}
+.count{background:var(--teal);color:#fff;padding:54px 0}
+.count .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.count b{display:block;font:700 40px Poppins}.count span{opacity:.85;font-size:14px}
+.head{text-align:center;max-width:560px;margin:0 auto 42px}.head p{color:var(--muted);margin:0}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card .ph{height:150px;background:linear-gradient(135deg,var(--teal),#2a8a9c)}
+.card:nth-child(2) .ph{background:linear-gradient(135deg,var(--coral),var(--sun))}
+.card:nth-child(3) .ph{background:linear-gradient(135deg,#12303a,#0f4c5c)}
+.card .in{padding:22px}.card small{color:var(--coral);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.card h3{font-size:20px;margin:6px 0 8px}.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.more{color:var(--coral);font-weight:600;font-size:14px}
+.tq{padding:26px}.stars{color:#f5a623;letter-spacing:2px;margin-bottom:10px}
+.who{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:14px}
+.who i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font:600 15px Poppins}
+.cta2{background:var(--coral);color:#fff;padding:56px 0}
+.cta2 .w{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta2 h2{margin:0;font-size:clamp(24px,3.4vw,34px)}
+.cta2 .btn{background:#fff;color:var(--ink)}
+footer{background:var(--deep);color:#c4d6db;padding:64px 0 0;font-size:14.5px}
+.cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+footer h4{color:#fff;font-size:17px;margin-bottom:16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer p{margin:0 0 8px}
+.bar{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding:20px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+@media (max-width:900px){.boxes,.count .w{grid-template-columns:repeat(2,1fr)}.two,.g3{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}nav{display:none}}
+@media (max-width:520px){.boxes,.cols{grid-template-columns:1fr}}
+</style>
+<style id="arq-tpl">
+.mb{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;border-radius:8px;font-size:22px;line-height:1;cursor:pointer;flex:0 0 auto}
+@media(max-width:860px){.mb{display:inline-flex}nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px 20px 14px;background:var(--hbg,#fff);border-bottom:1px solid var(--line,#ddd);box-shadow:0 12px 24px rgba(0,0,0,.12)}nav.open a{padding:12px 0;font-size:16px;border-bottom:1px solid var(--line,#eee)}}
+@media(max-width:520px){.demo{font-size:11px;padding:4px 8px;line-height:1.25}}
+.arq-tel{font-size:.85rem;opacity:.85;margin:8px 0}
+.arq-note{display:block;font-size:.78rem;margin-top:4px;color:#b45309}
+section[id]{scroll-margin-top:70px}
+.demo{background:#fff3cd;color:#5c4400;text-align:center;font:12px/1.3 system-ui,sans-serif;padding:5px 10px}header{position:sticky;top:0;z-index:50}</style></head>
+<body><div class="demo">Ejemplo de diseño con contenido ficticio · no es un negocio real</div>
+<div class="top"><div class="w"><span>📞 (998) 000 00 00 (ejemplo) &nbsp;·&nbsp; ✉ hello@brisastudio.example</span><span>Lun–Sáb: 7:00 – 20:00</span></div></div>
+<header><div class="w">
+<a class="logo" href="#home">Brisa<span>.</span>Studio</a>
+<nav><a class="on" href="#home">Inicio</a><a href="#about">Nosotros</a><a href="#classes">Clases</a><a href="#reviews">Opiniones</a><a href="#blog">Blog</a><a href="#contact">Contacto</a></nav>
+<a class="btn" href="#contact">Reservar clase</a>
+</div></header>
+
+<div class="hero" id="home"><div class="w">
+<span class="tag">Estudio de yoga y pilates</span>
+<h1>Encuentra tu equilibrio, una clase a la vez</h1>
+<p>Sesiones en grupos pequeños para todos los niveles, guiadas por instructores certificados en un espacio tranquilo y acogedor.</p>
+<div class="cta"><a class="btn" href="#contact">Reservar clase de prueba</a><a class="btn line" href="#classes">Ver clases</a></div>
+</div></div>
+
+<div class="w"><div class="boxes">
+<div class="box"><i>🧘</i><h4>Instructores expertos</h4><p>Maestros certificados que adaptan cada clase a ti.</p></div>
+<div class="box"><i>👥</i><h4>Grupos pequeños</h4><p>Máximo 8 personas para una atención real.</p></div>
+<div class="box"><i>🌿</i><h4>Todos los niveles</h4><p>Desde la primera vez hasta práctica avanzada.</p></div>
+<div class="box"><i>🗓</i><h4>Horarios flexibles</h4><p>Clases de mañana, tarde y fin de semana.</p></div>
+</div></div>
+
+<section id="about"><div class="w two">
+<div class="pic"><b><em>10+</em>años de práctica</b></div>
+<div>
+<div class="eyebrow">Sobre nosotros</div>
+<h2>Un estudio pensado para las personas</h2>
+<p>Brisa Studio es un negocio ficticio creado como ejemplo de diseño web. Muestra cómo un sitio claro y con varias secciones puede presentar servicios, generar confianza y facilitar el contacto.</p>
+<ul class="ck"><li>Clases aptas para principiantes</li><li>Tapetes y accesorios incluidos</li><li>Clase de prueba para nuevos socios</li></ul>
+<a class="btn" href="#contact">Saber más</a>
+</div></div></section>
+
+<div class="count"><div class="w">
+<div><b>12</b><span>Clases por semana</span></div><div><b>4</b><span>Instructores</span></div><div><b>350+</b><span>Socios felices</span></div><div><b>8</b><span>Máx. por grupo</span></div>
+</div></div>
+
+<section class="alt" id="classes"><div class="w">
+<div class="head"><div class="eyebrow">Nuestras clases</div><h2>Encuentra la práctica que va contigo</h2><p>Tres clases insignia para ganar fuerza, flexibilidad y calma.</p></div>
+<div class="g3">
+<div class="card"><div class="ph"></div><div class="in"><small>Yoga</small><h3>Flujo matutino</h3><p>Una secuencia suave de vinyasa para despertar el cuerpo e iniciar el día.</p><a class="more" href="#contact">Leer más →</a></div></div>
+<div class="card"><div class="ph"></div><div class="in"><small>Pilates</small><h3>Pilates de centro</h3><p>Trabajo controlado en tapete para fuerza, postura y estabilidad.</p><a class="more" href="#contact">Leer más →</a></div></div>
+<div class="card"><div class="ph"></div><div class="in"><small>Restaurar</small><h3>Restauración nocturna</h3><p>Estiramientos lentos y respiración para soltar la tensión tras un día largo.</p><a class="more" href="#contact">Leer más →</a></div></div>
+</div></div></section>
+
+<section id="reviews"><div class="w">
+<div class="head"><div class="eyebrow">Opiniones</div><h2>Lo que dicen nuestros socios</h2></div>
+<div class="g3">
+<div class="card tq"><div class="stars">★★★★★</div>“Tranquilo, claro y acogedor. Por fin encontré una rutina que puedo mantener.”<div class="who"><i>AM</i><span><b>Ana M.</b><br>Opinión de ejemplo</span></div></div>
+<div class="card tq"><div class="stars">★★★★★</div>“Los grupos pequeños hacen una gran diferencia. Las instructoras notan cada detalle.”<div class="who"><i>JR</i><span><b>Jorge R.</b><br>Opinión de ejemplo</span></div></div>
+<div class="card tq"><div class="stars">★★★★★</div>“La clase de la noche es lo mejor de mi semana. Muy recomendable.”<div class="who"><i>LS</i><span><b>Lucía S.</b><br>Opinión de ejemplo</span></div></div>
+</div></div></section>
+
+<div class="cta2" id="contact"><div class="w"><h2>¿Lista para empezar? Reserva tu clase de prueba.</h2><a class="btn" href="#contact">Escríbenos</a></div></div>
+
+<section class="alt" id="blog"><div class="w">
+<div class="head"><div class="eyebrow">Blog</div><h2>Novedades del estudio</h2></div>
+<div class="g3">
+<div class="card"><div class="ph"></div><div class="in"><small>Bienestar · 2 oct 2026</small><h3>5 estiramientos para una mejor mañana</h3><p>Movimientos simples que puedes hacer antes del desayuno.</p><a class="more" href="#blog">Leer más →</a></div></div>
+<div class="card"><div class="ph"></div><div class="in"><small>Pilates · 18 sep 2026</small><h3>Por qué importa el centro del cuerpo</h3><p>Cómo un centro fuerte mejora la postura y el equilibrio.</p><a class="more" href="#blog">Leer más →</a></div></div>
+<div class="card"><div class="ph"></div><div class="in"><small>Yoga · 5 sep 2026</small><h3>Tu primera clase de yoga: qué esperar</h3><p>Una guía amable para quien empieza desde cero.</p><a class="more" href="#blog">Leer más →</a></div></div>
+</div></div></section>
+
+<footer><div class="w">
+<div class="cols">
+<div><a class="logo" href="#home" style="color:#fff">Brisa<span>.</span>Studio</a><p style="margin-top:14px">Clases de yoga y pilates para todos los niveles, en un espacio tranquilo y acogedor.</p></div>
+<div><h4>Enlaces rápidos</h4><ul><li><a href="#about">Sobre nosotros</a></li><li><a href="#classes">Clases</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contacto</a></li></ul></div>
+<div><h4>Horario</h4><ul><li>Lun–Vie: 7:00 – 20:00</li><li>Sábado: 8:00 – 14:00</li><li>Domingo: cerrado</li></ul></div>
+<div><h4>Contacto</h4><p>123 Sample Street, Sample City</p><p>(998) 000 00 00 (ejemplo)</p><p>hello@brisastudio.example</p></div>
+</div>
+<div class="bar"><span>© 2026 Brisa Studio — ejemplo de diseño web</span><span>Privacy Policy · Terms</span></div>
+</div></footer>
+<script id="arq-tpl-js">
+(function(){
+var h=document.querySelector("header"),n=h&&h.querySelector("nav");
+if(n){var b=document.createElement("button");b.type="button";b.className="mb";b.setAttribute("aria-label","Abrir menú");b.setAttribute("aria-expanded","false");b.textContent="\u2630";
+ n.parentNode.insertBefore(b,n.nextSibling);
+ function c(){n.classList.remove("open");b.setAttribute("aria-expanded","false");b.textContent="\u2630"}
+ b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"\u2715":"\u2630"});
+ n.addEventListener("click",function(e){if(e.target.closest("a"))c()});
+ addEventListener("resize",function(){if(innerWidth>860)c()});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")c()})}
+var A={closed:function(d){return d.getMonth()===11&&(d.getDate()===24||d.getDate()===25)},iso:function(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}};
+var today=A.iso(new Date());
+document.querySelectorAll('input[type="date"]').forEach(function(i){
+ if(!i.min||i.min<today)i.min=today;
+ i.addEventListener("change",function(){var o=i.parentNode.querySelector(".arq-note");if(o)o.remove();if(!i.value)return;
+  if(i.value<i.min)i.value=i.min;var d=new Date(i.value+"T12:00");
+  if(A.closed(d)){d.setDate(26);i.value=A.iso(d);var s=document.createElement("span");s.className="arq-note";s.textContent="No atendemos el 24 y 25 de diciembre; movimos la fecha al 26.";i.parentNode.appendChild(s)}})});
+document.querySelectorAll('a[data-wa]').forEach(function(a){a.title="Demo: te atiende ArqByte"});
+})();
+</script></body>
+</html>

@@ -5,7 +5,7 @@
 <title>Inmobiliaria Horizonte · Casas, departamentos y terrenos en venta y renta en Cancún</title>
 <meta name="description" content="Inmobiliaria Horizonte: casas, departamentos, terrenos y locales en venta y renta. Filtra propiedades, guarda tus favoritas, agenda una visita y calcula tu mensualidad. Ejemplo de diseño con contenido ficticio.">
 <meta property="og:title" content="Inmobiliaria Horizonte"><meta property="og:image" content="img/prop-1.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Inmobiliaria Horizonte (ejemplo)","image":"img/prop-1.jpg","telephone":"+525573818173","address":{"@type":"PostalAddress","streetAddress":"Av. Ejemplo 100","addressLocality":"Cancún","addressCountry":"MX"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Inmobiliaria Horizonte (ejemplo)","image":"img/prop-1.jpg","telephone":"+529980000000","address":{"@type":"PostalAddress","streetAddress":"Av. Ejemplo 100","addressLocality":"Cancún","addressCountry":"MX"}}</script>
 <style>
 @font-face{font-family:DMSerif;font-weight:400;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:DMSerif;font-weight:400;font-style:italic;src:url(fonts/dm-serif-display-latin-400-italic.woff2) format("woff2");font-display:swap}
@@ -62,6 +62,19 @@ footer{background:var(--ink);color:#9aa3ad;padding:36px 0 70px;font-size:.86rem;
 .hero .w,.hp,.dg{grid-template-columns:minmax(0,1fr)}.mo{grid-template-rows:170px 170px}.gr{grid-template-columns:1fr 1fr}.as,.ps{grid-template-columns:1fr 1fr}.ac{grid-template-columns:110px 1fr}section{padding:56px 0}.wa.show{display:flex}.dg .tx{padding:22px}.bar select{flex:1}}
 @media(max-width:620px){.gr,.as,.ps{grid-template-columns:minmax(0,1fr)}.fg{grid-template-columns:1fr}.dtl{grid-template-columns:1fr 1fr}.mo{grid-template-columns:1fr 1fr;grid-template-rows:200px 120px}.mo figure:first-child{grid-row:auto;grid-column:span 2}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style><link rel="preload" as="image" href="img/prop-1.jpg"><style id="arq-tpl">
+section[id],footer[id]{scroll-margin-top:var(--hdh,88px)}
+dialog{margin:auto}
+dialog:not([open]){display:none}
+dialog[open]{max-height:calc(100dvh - 16px);overflow:auto}
+body{padding-bottom:30px}
+.arq-tel{font-size:.8rem;opacity:.85;margin:6px 0}
+.arq-note{display:block;font-size:.78rem;margin-top:4px;color:#b45309}
+@media(max-width:520px){
+.aviso{font-size:.64rem;padding:3px 6px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body{padding-bottom:22px}
+table{display:block;max-width:100%;overflow-x:auto}
+}
 </style></head><body>
 <a class="skip" href="#props">Saltar al contenido</a>
 <header><nav class="w" aria-label="Principal"><a class="logo" href="#top"><i></i>Horizonte</a><button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
@@ -96,7 +109,7 @@ footer{background:var(--ink);color:#9aa3ad;padding:36px 0 70px;font-size:.86rem;
 <details><summary>¿Puedo visitar en fin de semana?</summary><p>Sí, agenda tu visita por WhatsApp y la coordinamos según disponibilidad del propietario.</p></details>
 <details><summary>¿Me ayudan con el crédito?</summary><p>Te orientamos con la calculadora y con asesores de crédito aliados; la aprobación depende de la institución (ejemplo).</p></details></div></section>
 </main>
-<footer><div class="w">© Inmobiliaria Horizonte (ejemplo) · Av. Ejemplo 100, Cancún (ficticia) · Lun–Sáb 9:00 a 19:00 · Página de demostración creada por ArqByte con contenido ficticio</div></footer>
+<footer><p class="arq-tel">Tel. (998) 000 00 00 (ejemplo) · WhatsApp: demo, te atiende ArqByte</p><div class="w">© Inmobiliaria Horizonte (ejemplo) · Av. Ejemplo 100, Cancún (ficticia) · Lun–Sáb 9:00 a 19:00 · Página de demostración creada por ArqByte con contenido ficticio</div></footer>
 <a class="btn wa" href="https://wa.me/525573818173?text=Hola%2C%20quiero%20informes%20de%20Inmobiliaria%20Horizonte">Informes por WhatsApp</a>
 <div class="aviso">Ejemplo de diseño con contenido ficticio · no es un negocio real</div>
 <script>
@@ -120,7 +133,7 @@ $("#gr").innerHTML=L.length?L.map(p=>{const i=P.indexOf(p);return `<article clas
 $$(".hv").forEach(b=>b.onclick=()=>{fav.has(b.dataset.id)?fav.delete(b.dataset.id):fav.add(b.dataset.id);$("#fn").textContent=fav.size;list()});$$(".pc .btn").forEach(b=>b.onclick=()=>open(+b.dataset.i));
 if($("#cl"))$("#cl").onclick=()=>{$("#ft").value="";$("#fz").value="";$("#fp").selectedIndex=0;bd=0;onlyFav=false;["#fv","#fv2"].forEach(x=>$(x).setAttribute("aria-pressed","false"));$$("#fb button").forEach((x,i)=>x.setAttribute("aria-pressed",i===0));list()}}
 const tf=()=>{onlyFav=!onlyFav;["#fv","#fv2"].forEach(x=>$(x).setAttribute("aria-pressed",onlyFav));list();$("#props").scrollIntoView()};$("#fv").onclick=tf;$("#fv2").onclick=tf;
-const DS=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()+i+1);return d});
+const DS=(()=>{const r=[];for(let i=1;r.length<7;i++){const d=new Date();d.setDate(d.getDate()+i);if(!(d.getMonth()===11&&(d.getDate()===24||d.getDate()===25)))r.push(d)}return r})();
 $("#vd").innerHTML=DS.map(d=>`<option>${d.toLocaleDateString("es-MX",{weekday:"short",day:"numeric",month:"short"})}</option>`).join("");
 function open(i){cur=i;const p=P[i];$("#dm").src=`img/prop-${i+1}.jpg`;$("#dm").alt=p[1];$("#dt").innerHTML=[`prop-${i+1}`,"int-1","int-2","int-3"].map((n,k)=>`<button type="button" aria-pressed="${k===0}" aria-label="Foto ${k+1}" data-n="${n}"><img src="img/${n}.jpg" alt=""></button>`).join("");
 $$("#dt button").forEach(b=>b.onclick=()=>{$("#dm").src=`img/${b.dataset.n}.jpg`;$$("#dt button").forEach(x=>x.setAttribute("aria-pressed",x===b))});
@@ -137,4 +150,20 @@ $("#hr").innerHTML=`<small>Mensualidad estimada</small><div class="big">${m(pay)
 const bg=$(".burger"),ln=$(".links");bg.onclick=()=>{const o=ln.classList.toggle("open");bg.setAttribute("aria-expanded",o)};ln.onclick=e=>{if(e.target.tagName==="A")ln.classList.remove("open")};
 const sc=()=>$(".wa").classList.toggle("show",scrollY>innerHeight*.8);addEventListener("scroll",sc,{passive:true});sc();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});$$(".rv").forEach(x=>io.observe(x));list();
+</script><script id="arq-tpl-js">
+(function(){
+var A=window.ARQ={closed:function(d){return d.getMonth()===11&&(d.getDate()===24||d.getDate()===25)},
+iso:function(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}};
+function hd(){var h=document.querySelector("header");if(h)document.documentElement.style.setProperty("--hdh",(h.offsetHeight+8)+"px")}
+hd();addEventListener("resize",hd);addEventListener("load",hd);
+var today=A.iso(new Date());
+document.querySelectorAll('input[type="date"]').forEach(function(i){
+ if(!i.min||i.min<today)i.min=today;
+ function chk(){var n=i.parentNode.querySelector(".arq-note");if(n)n.remove();
+  if(!i.value)return;var d=new Date(i.value+"T12:00");
+  if(i.value<i.min){i.value=i.min;d=new Date(i.value+"T12:00");if(!A.closed(d))return}
+  if(A.closed(d)){d.setDate(26);i.value=A.iso(d);var s=document.createElement("span");s.className="arq-note";s.textContent="No atendemos el 24 y 25 de diciembre; moví la fecha al 26.";i.parentNode.appendChild(s);i.dispatchEvent(new Event("input",{bubbles:true}));i.dispatchEvent(new Event("change",{bubbles:true}))}}
+ i.addEventListener("change",chk)});
+document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){a.title="Demo: te atiende ArqByte"});
+})();
 </script></body></html>
